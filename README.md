@@ -1,5 +1,7 @@
 # Live Call Eval MVP
 
+> **已归档** · 6 个场景和离线评分演示已迁至 [agent_eval](https://github.com/AfonsoZhang/agent_eval/tree/main/demo/live_call_mvp)。此处保留原型、历史接口和报告渲染器。
+
 这是 `方案设计2.md` 中“直播升级通知”外呼评测方案的最小可运行版本。
 
 MVP 包含：
